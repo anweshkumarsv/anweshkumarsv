@@ -1,27 +1,53 @@
-# Hi, I'm Anwesh Kumar S V 👋
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Anwesh kumar SV</h1>
 
-🎓 B.Tech CSE graduate @ Dayananda Sagar College of Engineering, Bengaluru
-🤖 Building intelligent ML/DL systems, AI models, and data-driven insights
-📍 Bengaluru, India
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-- 🌱 Learning: deep learning architectures & AI system integration
-- 💼 Portfolio: [anweshsv.netlify.app](https://anweshsv.netlify.app)
-- 💬 Ask me about: Machine Learning, Deep Learning, Data Analysis
-- 📫 Reach me: anweshkumarsv@gmail.com
+## 📌 About Me
+- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
 
-## 🚀 Featured Projects
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=anweshkumarsv"><img src="https://www.gitskins.com/api/section/stats?username=anweshkumarsv&theme=github-dark&mode=dark" alt="anweshkumarsv's GitHub Stats" width="49%" /></a> -->
+  <img src="https://streak-stats.demolab.com/?user=anweshkumarsv&theme=nightowl&hide_border=true&cache_seconds=86400" alt="anweshkumarsv's GitHub Streak"  />
+</p>
 
-- **[MedImpute-X](https://github.com/anweshkumarsv/MedImpute-X)** — Medical time-series data imputation using BRITS, SAITS & GAIN, combined via a custom Fusion Network. Benchmarked on MIMIC-IV (PhysioNet). Outperforms every single-model baseline (RMSE 0.219 vs. 0.227 for best baseline, block missingness).
-- **[Customer Shopping Behavior Analysis](https://github.com/anweshkumarsv/customer_behavior_analysis)** — Transactional analytics with PostgreSQL + interactive Power BI dashboards.
-- **[Real Estate Price Prediction](https://github.com/anweshkumarsv/BHK1)** — Full-stack Bengaluru housing price predictor with a Flask REST API.
-- **[College Result Analysis & Visualization](https://github.com/anweshkumarsv/Result)** — SEE score & attendance analytics dashboard for faculty stakeholders.
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=anweshkumarsv&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=anweshkumarsv&theme=github-dark&mode=dark" alt="Anwesh kumar SV's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=anweshkumarsv&theme=github-dark&mode=dark" alt="anweshkumarsv's Activity Graph" />
+</p>
 
-## 🛠️ Toolkit
+## 🛠️ Languages & Tools
 
-**ML/DL:** Python · PyTorch · TensorFlow · Scikit-learn
-**Data:** Pandas · NumPy · SQL · PostgreSQL · Power BI · Tableau
-**Web/Deploy:** Flask · HTML/CSS/JavaScript
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
 
-## 🌐 Links
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-[Portfolio](https://anweshsv.netlify.app) · [LinkedIn](https://www.linkedin.com/in/anwesh-kumar-sv/) · [Resume](https://anweshsv.netlify.app/Resume_Anwesh_Kumar_S_V.pdf)
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Anwesh%20kumar%20SV" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+<div align="center">
+  <!---->
+</div>
+
+<p align="center"><sub>Anwesh kumar SV</sub></p>
+
+<p align="center"><sub>Anwesh kumar SV · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=anweshkumarsv">GitSkins</a></sub></p>
